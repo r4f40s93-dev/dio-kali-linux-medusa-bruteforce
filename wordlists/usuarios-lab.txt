@@ -1,0 +1,3 @@
+aluno_lab
+operador_lab
+teste_lab
